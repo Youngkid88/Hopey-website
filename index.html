@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hopey eBook Store</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f9ff;
+color:#333;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+}
+
+nav{
+background:white;
+padding:15px;
+text-align:center;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+nav a{
+text-decoration:none;
+margin:15px;
+color:#0d6efd;
+font-weight:bold;
+}
+
+.hero{
+padding:70px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#0d6efd;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:8px;
+}
+
+.books{
+padding:50px 20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.book{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.book img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.book h3{
+margin:15px 0;
+}
+
+.price{
+color:#0d6efd;
+font-size:24px;
+font-weight:bold;
+margin:10px;
+}
+
+.buy{
+display:inline-block;
+background:#28a745;
+color:white;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.about{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+footer{
+background:#0d6efd;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:25px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hopey eBook Store</h1>
+<p>Learn • Grow • Succeed</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#books">Books</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero">
+<h2>Transform Your Life Through Knowledge</h2>
+<p>Discover powerful books on wealth creation, faith, personal development and success.</p>
+
+<a class="btn" href="#books">Browse Books</a>
+</section>
+
+<section class="books" id="books">
+
+<div class="book">
+<img src="book1.jpg">
+<h3>Turning Miseries Into Opportunities</h3>
+<p class="price">₦5,000</p>
+<a class="buy" href="#">Buy Now</a>
+</div>
+
+<div class="book">
+<img src="book2.jpg">
+<h3>How To Create Wealth From Nothing</h3>
+<p class="price">₦4,500</p>
+<a class="buy" href="#">Buy Now</a>
+</div>
+
+<div class="book">
+<img src="book3.jpg">
+<h3>How To Use AI To Start a Side Hustle in 30 Days</h3>
+<p class="price">₦3,500</p>
+<a class="buy" href="#">Buy Now</a>
+</div>
+
+</section>
+
+<section class="about" id="about">
+<h2>About the Author</h2>
+
+<p>
+Welcome to Hopey eBook Store.
+Our mission is to inspire, educate and empower people through life-changing books on business, faith, technology and personal development.
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Hopey eBook Store. All Rights Reserved.</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/234YOURNUMBER">
+💬
+</a>
+
+</body>
+</html>
